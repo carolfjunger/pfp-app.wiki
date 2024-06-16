@@ -72,6 +72,24 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 - **/tsconfig.json**: Arquivo de confirgurações da biblioteca Tailwind
 
 
+### Descrição do modelo de dados
+
+(( inserir imagem com o modelo atualizado de dados ))
+
+(( precisa explicar 1 a 1? ))
+
+- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e/ou com a visualização
+- **navigation_rule**: Entidade que controla o fluxo de navegação do usuário
+  - *id*: Id incremntal
+  - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuáirio responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo ser tipo json para que ele poder ser modificado no futuro caso o fluxo das perguntas do sistema mude.
+  - *question_id*: Id da pergunta 
+  - *option_id*: Id da opção (se vazio a regra vale para todas as opções da pergunta)
+   
+
+  
+
+
+
 
 
 
