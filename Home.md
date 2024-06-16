@@ -1,1 +1,79 @@
-Welcome to the pfp-app wiki!
+## Descrição
+
+O objetivo deste programa é fornecer apoio ao usuário na avaliação de visualizações de dados. Nele, o usuário carrega a imagem da sua visualização e responde a uma série de perguntas sobre o seu gráfico. A partir das respostas, são gerados feedbacks para que o usuário reflita sobre sua visualização. Os principais usuários deste programa são cientistas de dados, designers e pesquisadores que trabalham diretamente com visualizações de dados.
+
+Esta é a primeira versão do programa. Após o desenvolvimento da pesquisa de mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
+
+
+
+<!-- inclua na breve descrição as seguintes informações:
+
+~~a principal função de seu programa (e.g. gerenciador de datasets)~~
+~~exemplos de funções específicas relevantes que o programa oferece (e.g. criação, organização, manutenção, busca e recuperação de datasets)~~
+~~que usuário(s) o seu programa foi concebibo para atender primordialmente (e.g. pesquisadores especializados em [QUE ÁREA?], profissionais especializados em [QUE ÁREA?], professores [DE QUE DISCIPLINAS, EM QUE GRAU, ETC.], estudantes [DE QUE DISCIPLINAS, EM QUE GRAU, ETC.])~~
+a natureza do seu programa (e.g. prova (parcial ou completa) de conceito, ferramenta utilitária (acabada ou inacabada), módulo de sistema em desenvolvimento (por você ou por colaboradores) [?]
+
+ressalvas, se houver (informe de maneira breve, porém clara, qualquer ressalva de uso de que os interessados em seu programa devem estar cientes)-->
+
+
+
+## Visão de Projeto
+
+
+## Documentação Técnica do Projeto
+
+<!-- Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica. -->
+
+### Requisitos Funcionais
+
+[RF1] O sistema permitirá que o usuário suba uma visualização em formato de imagem;
+
+[RF2] O sistema apresentará uma série de perguntas a respeito da visualização para que o usuário responda;
+
+[RF3] O sistema permetirá que o usuário responda perguntas de multipla escolha (seleção única e multipla) e perguntas de texto livre;
+
+[RF4] O sistema deverá ser capaz de apresentar feedback para o usuário após a resposta de uma pergunta e ao final do processo;
+
+### Requisitos não funcionais
+
+[RNF1] O sistema será uma aplicação web; {faz sentido ter esse requisito? a ideia é que a aplicação esteja no ar na versão final, mas por enquanto vai estar tudo no local}
+
+[RNF2] O sistema será desenvolvido no framework Next.js (versão 14.2.3) com a bibliteca Ant Design (versão 5.17.4) para desenvolvimento da UI e a ORM Prisma (versão 5.17.4) para gerenciamento do banco de dados;
+
+[RNF3] O sistema utilizará um banco de dados Postegrsql local.
+
+[RNF4] O sistema deverá usar uma versão do node igual ou superiro a 21.2.0
+
+### Descrição da arquitetura
+
+O sistema segue o modelo padrão sugerido pelo framework Next.js. 
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/03485a13-3147-4564-8898-5feb8209457e)
+
+- **/.next/** : Pasta gerada automaticamente pelo Next.js
+- **/image/** : Pasta com as imagens utilizadas para fim de teste do projeto
+- **/node_modules/**: Dependências do projeto instaladas pelo npm
+- **/prisma/**: Pasta de gerenciamento do banco de dados
+   - **/migrations**: Pasta contendo as alterações feitas no banco de dados ao longo do desenvolvimento
+   - **/schema.prisma**: Arquivo com o esquema do banco de dados
+- **/public/**: Arquivos estáticos acessíveis publicamente
+- **/src/**: Pasta com o todo o gerenciamento do front-end do projeto
+   - preencher quando avançar mais para não ter retrabalho 
+- **/.env**: Arquivo com as variáveis de ambiente do projeto
+- **/.eslintrc.json**: Arquivo de configuração do ESlint
+- **/.gitignore**: Arquivo que serão ignorados do git
+- **/next-env.d.ts**: Arquivo gerado na inicialização do Next.js
+- **/next.config.mjs**: Arquivo de configuração do Next.js
+- **/package-lock.json**: Arquivo gerado automaticamente com a versão exata das dependencias instaladas (https://materialpublic.imd.ufrn.br/curso/disciplina/3/78/2/3)
+- **/package.json**: Arquivo com os metadados do sistema e suas dependencias (https://materialpublic.imd.ufrn.br/curso/disciplina/3/78/2/3)
+- **/postcss.config.mjs**: Arquivo gerado na inicialização do Next.js para gerenciamento do CSS
+- **/README.md**: Arquivo com as orientações básicas de uso do sistema
+- **/tailwind.config.ts**: Arquivo de confirgurações da biblioteca Tailwind
+- **/tsconfig.json**: Arquivo de confirgurações da biblioteca Tailwind
+
+
+
+
+
+
+
