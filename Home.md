@@ -26,23 +26,23 @@ ressalvas, se houver (informe de maneira breve, porém clara, qualquer ressalva 
 
 ### Requisitos Funcionais
 
-[RF1] O sistema permitirá que o usuário suba uma visualização em formato de imagem;
+[RF1] O sistema permitirá que o usuário faça upload de uma visualização no formato de imagem;
 
-[RF2] O sistema apresentará uma série de perguntas a respeito da visualização para que o usuário responda;
+[RF2] O sistema apresentará uma série de perguntas sobre a visualização para que o usuário responda;
 
-[RF3] O sistema permetirá que o usuário responda perguntas de multipla escolha (seleção única e multipla) e perguntas de texto livre;
+[RF3] O sistema permitirá que o usuário responda a perguntas de múltipla escolha (seleção única e múltipla) e perguntas de texto livre;
 
-[RF4] O sistema deverá ser capaz de apresentar feedback para o usuário após a resposta de uma pergunta e ao final do processo;
+[RF4] O sistema deverá ser capaz de fornecer feedback ao usuário após a resposta de uma pergunta e ao final do processo;
 
 ### Requisitos não funcionais
 
-[RNF1] O sistema será uma aplicação web; {faz sentido ter esse requisito? a ideia é que a aplicação esteja no ar na versão final, mas por enquanto vai estar tudo no local}
+[RNF1] O sistema será uma aplicação web; {este requisito ainda faz sentido? A ideia é que a aplicação esteja online na versão final, mas por enquanto estará localmente}
 
-[RNF2] O sistema será desenvolvido no framework Next.js (versão 14.2.3) com a bibliteca Ant Design (versão 5.17.4) para desenvolvimento da UI e a ORM Prisma (versão 5.17.4) para gerenciamento do banco de dados;
+[RNF2] O sistema será desenvolvido utilizando o framework Next.js (versão 14.2.3) com a biblioteca Ant Design (versão 5.17.4) para o desenvolvimento da UI e a ORM Prisma (versão 5.17.4) para o gerenciamento do banco de dados;
 
-[RNF3] O sistema utilizará um banco de dados Postegrsql local.
+[RNF3] O sistema utilizará um banco de dados PostgreSQL local;
 
-[RNF4] O sistema deverá usar uma versão do node igual ou superiro a 21.2.0
+[RNF4] O sistema deverá utilizar uma versão do Node.js igual ou superior a 21.2.0.
 
 ### Descrição da arquitetura
 
