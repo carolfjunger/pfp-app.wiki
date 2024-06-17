@@ -1,19 +1,7 @@
-## Descrição
+## Breve Descrição
 
-O objetivo deste programa é fornecer apoio ao usuário na avaliação de visualizações de dados. Nele, o usuário carrega a imagem da sua visualização e responde a uma série de perguntas sobre o seu gráfico. A partir das respostas, são gerados feedbacks para que o usuário reflita sobre sua visualização. Os principais usuários deste programa são cientistas de dados, designers e pesquisadores que trabalham diretamente com visualizações de dados.
+O objetivo deste programa é fornecer apoio ao usuário na avaliação de visualizações de dados. Nele, o usuário carrega a imagem da sua visualização e responde a uma série de perguntas sobre o seu gráfico. A partir das respostas, são gerados feedbacks para que o usuário reflita sobre sua visualização. Os principais usuários deste programa são cientistas de dados, designers e pesquisadores que trabalham diretamente com visualizações de dados. Esse projeto é uma Prova de Conceito com objetivo de validar a estrutura da feramenta para que no futuro, após uma revisão de literatura (em curso), sejam inseridos dados relacionados as aspectos éticos e morais de visualizações de dados. Esta é a primeira versão do programa. Após o desenvolvimento da pesquisa de mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
 
-Esta é a primeira versão do programa. Após o desenvolvimento da pesquisa de mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
-
-
-
-<!-- inclua na breve descrição as seguintes informações:
-
-~~a principal função de seu programa (e.g. gerenciador de datasets)~~
-~~exemplos de funções específicas relevantes que o programa oferece (e.g. criação, organização, manutenção, busca e recuperação de datasets)~~
-~~que usuário(s) o seu programa foi concebibo para atender primordialmente (e.g. pesquisadores especializados em [QUE ÁREA?], profissionais especializados em [QUE ÁREA?], professores [DE QUE DISCIPLINAS, EM QUE GRAU, ETC.], estudantes [DE QUE DISCIPLINAS, EM QUE GRAU, ETC.])~~
-a natureza do seu programa (e.g. prova (parcial ou completa) de conceito, ferramenta utilitária (acabada ou inacabada), módulo de sistema em desenvolvimento (por você ou por colaboradores) [?]
-
-ressalvas, se houver (informe de maneira breve, porém clara, qualquer ressalva de uso de que os interessados em seu programa devem estar cientes)-->
 
 
 
@@ -21,8 +9,6 @@ ressalvas, se houver (informe de maneira breve, porém clara, qualquer ressalva 
 
 
 ## Documentação Técnica do Projeto
-
-<!-- Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica. -->
 
 ### Requisitos Funcionais
 
@@ -76,9 +62,30 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 
 (( inserir imagem com o modelo atualizado de dados ))
 
-(( precisa explicar 1 a 1? ))
-
-- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e/ou com a visualização
+- **data_variable**: Entidade com as variáveis de dados
+  - *id*: Id (incremental) da variável de dado
+  - *name*: Nome da variável de dado
+  - *data_type*: Tipo da variável de dado ['categoric', 'numeric' ou 'timeseries']
+  - *mapping_id*: Id do mapping relacionado
+- **feedback**: Entidade com os feedbacks
+  - *id*: Id (incremental) do feedback
+  - *text*: Texto da mensagem de feedback
+  - *option_id*:  Id da opção relacionada
+  - *question_id*: Id da questão relacionada
+  - *after_question*: Booleano indicando se o feedback aparece depois da pergunta ou não. [se 'true' aparece, se não não aparece]
+- **graph_types**: Entidade com os tipos de gráficos
+  - *id*: Id (incremental) do tipo de gráfico
+  - *name*: Nome do tipo de gráfico
+  - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
+  - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
+  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados [se 'true' é ordenado, se não, não é]
+- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e/ou com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
+  - *id*: Id (incremental) do mapping
+<!--  - *name*: Nome do tipo de gráfico
+  - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
+  - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
+  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados [se 'true' é ordenado, se não, não é]
+-->
 - **navigation_rule**: Entidade que controla o fluxo de navegação do usuário
   - *id*: Id incremntal
   - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuáirio responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo ser tipo json para que ele poder ser modificado no futuro caso o fluxo das perguntas do sistema mude.
