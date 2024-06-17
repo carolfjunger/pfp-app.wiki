@@ -62,36 +62,86 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 
 (( inserir imagem com o modelo atualizado de dados ))
 
+O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). A descrição das entidades está abaixo. Em negrito é o nome da entidade e em itálico o atributo relacionado a ela. Quando a descrição do atributo é seguida de colchetes, significa que este atriubto é aceita os tipos descritos entre colchetes.
+
 - **data_variable**: Entidade com as variáveis de dados
   - *id*: Id (incremental) da variável de dado
   - *name*: Nome da variável de dado
   - *data_type*: Tipo da variável de dado ['categoric', 'numeric' ou 'timeseries']
   - *mapping_id*: Id do mapping relacionado
+  - *ordered*: Valor que indica se o dado está ordenado ['descending', 'ascending', NULL]
 - **feedback**: Entidade com os feedbacks
   - *id*: Id (incremental) do feedback
   - *text*: Texto da mensagem de feedback
   - *option_id*:  Id da opção relacionada
   - *question_id*: Id da questão relacionada
-  - *after_question*: Booleano indicando se o feedback aparece depois da pergunta ou não. [se 'true' aparece, se não não aparece]
+  - *after_question*: Booleano indicando se o feedback aparece depois da pergunta ou não (se 'true' aparece, se não não aparece)
 - **graph_types**: Entidade com os tipos de gráficos
   - *id*: Id (incremental) do tipo de gráfico
   - *name*: Nome do tipo de gráfico
   - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
   - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
-  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados [se 'true' é ordenado, se não, não é]
+  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados (se 'true' é ordenado, se não, não é)
 - **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e/ou com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
   - *id*: Id (incremental) do mapping
-<!--  - *name*: Nome do tipo de gráfico
-  - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
-  - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
-  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados [se 'true' é ordenado, se não, não é]
--->
+  - *data_variable_id*: Id da variável de dado relacionada
+  - *visual_variable_id*: Id da variável de visual relacionada
+  - *variables_type*: Tipo da variável ['nominal', 'ordinal', 'generic', 'informative']*Esse tipo vale para variáveis de dado e visuais 
+  - *visualization_id*: Id da visualização relacionada
+  - *aggregator*: Agregador do dado ['count',  'frequency', 'percentage']
 - **navigation_rule**: Entidade que controla o fluxo de navegação do usuário
   - *id*: Id incremntal
   - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuáirio responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo ser tipo json para que ele poder ser modificado no futuro caso o fluxo das perguntas do sistema mude.
   - *question_id*: Id da pergunta 
   - *option_id*: Id da opção (se vazio a regra vale para todas as opções da pergunta)
-   
+- **option**: Entidade com as opções das questões
+  - *id*: Id (incremental) da opção
+  - *text*: Texto da opção, se tiver.
+  - *type*: Tipo da opção 
+  - *question_id*: Id da questão relacionada
+- **question**: Entidade com as questões
+  - *id*: Id (incremental) da questão
+  - *text*: Texto da questão
+  - *is_first_question*: Booleano que indica se é a primeira questão do grupo
+  - *question_group_id*: Id do grupo de questão relacionado
+  - *question_vars*: ???? cai ??????
+- **question_group**: Entidade com os grupos de questões
+  - *id*: Id (incremental) do grupo de questão
+  - *topic*: Tópico relacionado a questão
+- **references**: Entidade com as referências usadas nos feedbacks
+  - *id*: Id (incremental) da referência
+  - *author*: Nome dos autores (cadastrar separado por virgula) 
+  - *title*: Título da publicação
+  - *DOI*: Digital Object Identifier (https://www.doi.org/)
+  - *url*: URL da publicação 
+  - *citation*: Forma de referenciar a publicação (o formato usado hoje é "(Sobrenomes, Ano)")
+- **user_answer**: Entidade com as respostas do usuário 
+  - *id*: Id (incremental) da resposta
+  - *option_id*: Id da opção relacionado
+  - *question_id*: Id da questão relacionado
+  - *user_id*: Id do usuário relacionado
+  - *value*: Texto da questão 
+- **user**: Entidade com os usuário 
+  - *id*: Id (incremental) do usuário
+  - *name*: Nome do usuário
+- **visual_variable**: Entidade com as variáveis visuais
+  - *id*: Id (incremental) da variável 
+  - *name*: Nome da variável 
+  - *mapping_id*: Id do mapping relacionado
+  - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeade nesta versão, mas para adicionar outros é só alterar o enum relacionado
+- **visualization**: Entidade com as visualizações
+  - *id*: Id (incremental) da visualização
+  - *name*: Nome da visualização
+  - *file*: Arquivo em Base64
+  - *graph_types_id*: Id do tipo de gráfico relacionado
+  - *user_id*: Id do usuário relacionado
+
+
+
+
+
+
+
 
   
 
