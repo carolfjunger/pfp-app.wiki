@@ -62,7 +62,10 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 
 (( inserir imagem com o modelo atualizado de dados ))
 
-O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). A descrição das entidades está abaixo. Em negrito é o nome da entidade e em itálico o atributo relacionado a ela. Quando a descrição do atributo é seguida de colchetes, significa que este atriubto é aceita os tipos descritos entre colchetes.
+O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). 
+A descrição das entidades e atributos está abaixo. Em negrito é o nome da entidade e em itálico os atributos relacionado a ela. 
+
+Quando a descrição do atributo é seguida de colchetes, significa que este atriubto pode ser apenas os tipos descritos entre colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
 
 - **data_variable**: Entidade com as variáveis de dados
   - *id*: Id (incremental) da variável de dado
@@ -97,7 +100,7 @@ O esquema está definido também no arquivo [schema.prisma](https://github.com/c
 - **option**: Entidade com as opções das questões
   - *id*: Id (incremental) da opção
   - *text*: Texto da opção, se tiver.
-  - *type*: Tipo da opção 
+  - *type*: Tipo da opção ['bigText', 'text', 'singleSelect' e 'number'] 
   - *question_id*: Id da questão relacionada
 - **question**: Entidade com as questões
   - *id*: Id (incremental) da questão
