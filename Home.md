@@ -145,8 +145,44 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *user_id*: Id do usuário relacionado
 
 
+## Manual de Utilização para Usuários Contemplados
+
+Para ultilizar o sistema é necessário ter a versão do Node.js igual ou superior a 21.2.0 instaladas no seu computador. Caso tenha uma outra versão você pode usar um [Node Version Manager](https://github.com/nvm-sh/nvm) para usar a versão adequada.
+
+É necessário também ter um banco PostgreSQL para popular os dados. Para usar um banco local você deve instalar o [PostgreSQL](https://www.postgresql.org/download/) e criar um banco no [pgAdmin](https://medium.com/@authfy/how-to-create-a-database-in-postgresql-76cd799f578e)
+
+### Usuário que pretende usar o sistema
+
+Para utilizar o sistema é necessário que você clone este repositório localmente e instale os pacotes necessários.
+
+Rode os seguintes comandos na sua linha de comando
 
 
+1. Clone este repositório
+
+```git clone git@github.com:carolfjunger/pfp-app.git```
+
+2. Instale as dependencias necessárias
+
+```npm install```
+
+Para popular o seu banco local com os fluxos já previstos você deve
+
+1. Criar um arquivo `.env ` e adicionar a variável de ambiente DATABASE_URL no seguinte formato `postgresql://USER:PASSWORD@HOST:PORT/DATABASE?schema=SCHEMA` como o exemplo abaixo:
+
+**.env**
+
+```DATABASE_URL=your url" ```
+
+2. Para popular o banco com o modelo de dados basta rodar o seguinte comando
+
+```npx prisma migrate dev --name init ```
+
+3. Para carregar os fluxos já criados basta rodar o script **** **[PREENCHER DEPOIS]**
+
+
+
+### Usuário que pretende aprimorar o sistema com novos fluxos
 
 
 
