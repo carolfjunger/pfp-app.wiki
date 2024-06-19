@@ -72,7 +72,7 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *name*: Nome da variável de dado
   - *data_type*: Tipo da variável de dado ['categoric', 'numeric' ou 'timeseries']
   - *mapping_id*: Id do mapping relacionado
-  - *ordered*: Valor que indica se o dado está ordenado ['descending', 'ascending', NULL]
+  - *ordered*: Valor que indica se o dado está ordenado ['descending', 'ascending', 'notOrdered', NULL]
 - **feedback**: Entidade com os feedbacks
   - *id*: Id (incremental) do feedback
   - *text*: Texto da mensagem de feedback
