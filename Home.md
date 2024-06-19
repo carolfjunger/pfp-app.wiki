@@ -11,7 +11,7 @@ O objetivo deste programa é fornecer apoio ao usuário na avaliação de visual
 
 Maria está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada ela vê uma mensagem dizendo que ela já respondeu esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas alterar aquela pergunta específica, ela fica frustada e recomeça o processo. 
 
-> Este caso apresenta uma limitação do sistema. Não foi previsto nesta versão a posibilidade do usuário editar a sua resposta. Ainda faltam estudos 
+> Este caso demonstra uma limitação do sistema, pois não foi contemplada nesta versão a possibilidade de o usuário editar sua resposta. Ainda são necessários estudos para determinar como essa funcionalidade seria implementada. O objetivo do sistema não é permitir que o usuário edite suas respostas para se alinhar com o feedback recebido, mas sim usar os feedbacks como suporte para reflexão e, se for pertinente, ajustar sua perspectiva.
 
 ## Documentação Técnica do Projeto
 
