@@ -7,6 +7,11 @@ O objetivo deste programa é fornecer apoio ao usuário na avaliação de visual
 
 ## Visão de Projeto
 
+### Cenário Negativo 1 (i.e. cenário que expõe uma limitação conhecida e esperada do programa)
+
+Maria está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada ela vê uma mensagem dizendo que ela já respondeu esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas alterar aquela pergunta específica, ela fica frustada e recomeça o processo. 
+
+> Este caso apresenta uma limitação do sistema. Não foi previsto nesta versão a posibilidade do usuário editar a sua resposta. Ainda faltam estudos 
 
 ## Documentação Técnica do Projeto
 
