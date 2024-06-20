@@ -181,6 +181,11 @@ Para popular o seu banco local com os fluxos já previstos você deve
 3. Para carregar os fluxos já criados basta rodar o script **** **[PREENCHER DEPOIS]**
 
 
+Com os fluxos carregados basta rodar o seguinte comando e o projeto estára rodando em `http://localhost:3000/`
+
+` npm run dev `
+
+
 
 ### Usuário que pretende aprimorar o sistema com novos fluxos
 
