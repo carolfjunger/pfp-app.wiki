@@ -15,6 +15,22 @@ Maria está usando o programa para aprimorar sua visualização de dados. Ela es
 
 > Este caso demonstra uma limitação do sistema, pois não foi contemplada nesta versão a possibilidade de o usuário editar sua resposta. Ainda são necessários estudos para determinar como essa funcionalidade seria implementada. O objetivo do sistema não é permitir que o usuário edite suas respostas para se alinhar com o feedback recebido, mas sim usar os feedbacks como suporte para reflexão e, se for pertinente, ajustar sua perspectiva.
 
+### Cenário Negativo 2
+
+Joana é especialista em visualização de dados. Ela está inserindo um novo fluxo de perguntas na ferramenta. Em uma das questões de multipla escolha que ela planejou ela quer deixar uma última opção como texto livre para o usuário incluir alguma opção não planejada por ela. Como no exemplo abaixo: 
+
+```
+Qual opção se encaixa com sua visualização?
+() xxx
+() yyy
+() zzz
+() Outra: [     ] -> input com texto livre
+```
+
+Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'Outra' como `text`. Porém ao rodar o programa para testar o fluxo criado, ela percebeu que a opção 'Outra' aparece como um `singleSelect` normal, sem a opção de adicionar um texto livre ao lado. Joana fica frustada e resolve tirar a pergunta do seu fluxo.
+
+> Esse caso mostra uma limitação do programa, apesar do tipo estar relacionado a opção e não a pergunta, neste primeiro momento estamos olhando apenas para o tipo da primeira opção e considerando que esse tipo vale para todas as outras. Temos como objetivo superar essa limitação em versões futuras.
+
 ## Documentação Técnica do Projeto
 
 ### Requisitos Funcionais
