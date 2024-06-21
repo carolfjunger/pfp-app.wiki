@@ -17,6 +17,19 @@ Maria está usando o programa para aprimorar sua visualização de dados. Ela ab
 
 Joana é especialista em visualização de dados. Ela deseja aprimorar a ferramenta inserindo um novo fluxo. Ela mapeia o fluxo, definindo perguntas, suas possíveis opções de respostas e seus feedbacks. A partir daí, ela escreve um script SQL para popular este novo fluxo no seu banco de dados. Após rodar o script, ela valida que as perguntas e feedbacks foram criados no banco e roda o programa validando que o fluxo foi criado corretamente e já está disponível para futuros usuários. 
 
+<!--- ### Cenário Positivo 3
+
+Laura é especialista em visualização de dados. Ela deseja criar uma nova regra de navegação. Ela deseja criar uma condição para uma pergunta que olhe um grupo de respostas anteriores, para definir qual é a pergunta seguinte. Para isso, ela abre o código do projeto em seu computador e na função `handleNavigationRule` localizada no arquivo `src\app\questionnaire\[questionId]\page.tsx`. Ela edita a função inserindo o código abaixo: 
+ 
+```
+if(rule?.lookBack){
+    await lookBack(rule?.lookBack?.value)
+} 
+```
+
+Então, ela cria o arquivo `lookBack.ts` na pasta `src\nagevationsRules`. 
+-->
+
 ### Cenário Negativo 1 (i.e. cenário que expõe uma limitação conhecida e esperada do programa)
 
 Maria está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada ela vê uma mensagem dizendo que ela já respondeu esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas alterar aquela pergunta específica, ela fica frustada e recomeça o processo. 
