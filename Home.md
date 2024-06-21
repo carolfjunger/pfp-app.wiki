@@ -35,7 +35,7 @@ Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'O
 
 Clara está respondendo as perguntas relacionadas a sua visualização. Até que após salvar uma respostas aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
 
-> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou do lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos mapear mais erros para melhorar a experiência do usuário.
+> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou do lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
 
 
 ## Documentação Técnica do Projeto
