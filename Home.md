@@ -9,6 +9,12 @@ Esse projeto é uma Prova de Conceito com objetivo de validar a estrutura da fer
 
 ## Visão de Projeto
 
+### Cenário Positivo 1 (i.e. cenário que dá certo)
+
+Maria está usando o programa para aprimorar sua visualização de dados. Ela abre a ferramenta já configurada em seu computador e começa o processo. Primeiro ela preenche o seu nome de usuário, depois sobe a imagem da sua visualização e define um nome para ela. A partir daí, ela segue um fluxo respondendo diversas perguntas relacionada a sua visualização. Até que ela chega à pergunta sobre se sua visualização possui um título. Ao responder "Não" aparece uma modal em sua tela indicando que é importante que a visualizção dela tenha um título. Então, ela avança e é redirecionada para a página final com os feedbacks. Ela reflete sobre as informações e altera o que achar relevante em sua visualização com intuito de aprimora-la. 
+
+
+
 ### Cenário Negativo 1 (i.e. cenário que expõe uma limitação conhecida e esperada do programa)
 
 Maria está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada ela vê uma mensagem dizendo que ela já respondeu esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas alterar aquela pergunta específica, ela fica frustada e recomeça o processo. 
