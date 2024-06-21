@@ -17,6 +17,10 @@ Maria está usando o programa para aprimorar sua visualização de dados. Ela ab
 
 Joana é especialista em visualização de dados. Ela deseja aprimorar a ferramenta inserindo um novo fluxo. Ela mapeia o fluxo, definindo perguntas, suas possíveis opções de respostas e seus feedbacks. A partir daí, ela escreve um script SQL para popular este novo fluxo no seu banco de dados. Após rodar o script, ela valida que as perguntas e feedbacks foram criados no banco e roda o programa validando que o fluxo foi criado corretamente e já está disponível para futuros usuários. 
 
+### Cenário Positivo 3
+
+Laura é especialista em visualização de dados. E quer criar um novo fluxo relacionado a variáveis visuais da visualização. Em uma das perguntas é necessário criar uma ação para criar a variável visual no banco de dados. Laura abre então o arquivo `actions.ts` e cria a função `saveVisualVarible`. Então, ela cria uma `navegation_rule` no banco com atributo rule `{"action": "saveVisualVarible"}`. Então, ela roda o projeto e valida que a variável visual foi criada, após responder a pergunta.
+
 <!--- ### Cenário Positivo 3
 
 Laura é especialista em visualização de dados. Ela deseja criar uma nova regra de navegação. Ela deseja criar uma condição para uma pergunta que olhe um grupo de respostas anteriores, para definir qual é a pergunta seguinte. Para isso, ela abre o código do projeto em seu computador e na função `handleNavigationRule` localizada no arquivo `src\app\questionnaire\[questionId]\page.tsx`. Ela edita a função inserindo o código abaixo: 
