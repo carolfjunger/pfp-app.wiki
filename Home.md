@@ -264,14 +264,44 @@ VALUES ('texto_da_pergunt', id_do_question_group_criado);
 **Criando uma opção para uma pergunta**
 
 1. Definir o texto e tipo da opção
+
   1.1. Hoje os possíveis tipos são: `bigText `(texto longo com multiplas linhas), `text `(texto curto com uma única linha), `number `(apenas números) e `singleSelect` (select único)
+
   1.2 Caso sua opção seja `bigText` ou `text` ou `number`, basta deixar o texto da opção como string vazia ('')
+
 2. Criar um script SQL para inserir a nova opção no banco de dados
 
 ```
 INSERT into "option"(text, "type", question_id)
 VALUES ('texto_da_opção', 'singleSelect', id_da_questão);
 ```
+
+**Criando um novo tipo de opção**
+
+1. Alterar o arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma)
+
+  1.1. Em `enum option_type {}` adicionar uma nova linha com o nome do novo tipo
+
+```
+enum option_type {
+  bigText
+  text
+  singleSelect
+  number
+  novo_tipo
+}
+```
+   1.2. Abra a linha de comando e rodar o comando abaixo. Ele criará e rodará o script sql para fazer a alterção necessária no banco de dados 
+```
+npx prisma migrate dev --name add_new_option_type
+npx prisma migrate deploy
+``` 
+
+2. Alterar o código para ele lidar com esse novo tipo de opção
+
+2.1. Abra o arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx). Caso o seu novo tipo seja um Select ou Input diferente, basta editar os componentes `QuestionSelect` ou  `QuestionInput` para aceitar o seu novo tipo criado. Se não, você deve criar um novo componente para o seu novo tipo, sugerimos que você duplique o arquivo `QuestionSelect` ou  `QuestionInput` e adpate-o para o seu novo tipo. Eles ficam na pasta [src/components](https://github.com/carolfjunger/pfp-app/tree/main/src/components)
+ 
+
 
 
 
