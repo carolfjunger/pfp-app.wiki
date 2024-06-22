@@ -322,6 +322,36 @@ export default async function callAction(name : string, params : Array<any>){
 
 4. Caso tenha sido cadastrado um `handleNext`. É possível passar duas chaves para o `handleNext`: `question_id`, que redireciona o usuário para a próxima questão, e `question_group_id`, que redireciona o usuário para a primeira questão do question_group. Caso queira criar um novo fluxo de redirecionamento basta editar a lógica da função handleNext, no arquivo [src/nagevationsRules/handleNext.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/handleNext.ts).
 
+5. Caso queira criar uma nova regra. 
+
+5.1. Você deve adicionar uma nova chave no atributo rule, como exemplificado abaixo.
+
+```
+UPDATE navegation_rule
+SET rule = '{ "action": "função_a_ser_chamada", "handleNext": {"question_id": id_da_proxima_questao }, "nova_regra": "valor_nova_regra"  }'
+WHERE condição;
+```
+
+5.2 Editar a função `handleNavigationRule` no arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx) e adicionar a condição para tratar a nova regra.
+
+```
+const handleNavigationRule = async (optionId: number | null, value: string | null) => {
+    const navigationRule = optionId ? await getnavigationRule(question.id, optionId) : null
+    if(!navigationRule) {
+      route.replace(`/feedback?visualizationId=${visualizationId}`)
+      return
+    } 
+    const rule = JSON.parse(navigationRule?.rule || '')
+    if(rule?.action){
+      await callAction(rule?.action, [value, visualizationId])
+    } if(rule?.nova_regra){
+      // executa tarefa relacionada a nova regra
+    } 
+    handleNext(rule?.handleNext, Number(visualizationId))
+  }
+```
+
+
 
 
 
