@@ -302,7 +302,7 @@ npx prisma migrate deploy
 2.1. Abra o arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx). Caso o seu novo tipo seja um Select ou Input diferente, basta editar os componentes `QuestionSelect` ou  `QuestionInput` para aceitar o seu novo tipo criado. Se não, você deve criar um novo componente para o seu novo tipo, sugerimos que você duplique o arquivo `QuestionSelect` ou  `QuestionInput` e adpate-o para o seu novo tipo. Eles ficam na pasta [src/components](https://github.com/carolfjunger/pfp-app/tree/main/src/components)
  
 
-
+**Criando uma nova regra de navegação**
 
 
 
