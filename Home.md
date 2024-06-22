@@ -75,13 +75,14 @@ Clara é uma pesquisadora iniciante que está respondendo as perguntas relaciona
 
 [RF2] O sistema apresentará uma série de perguntas sobre a visualização para que o usuário responda;
 
-[RF3] O sistema permitirá que o usuário responda a perguntas de múltipla escolha (seleção única e múltipla) e perguntas de texto livre;
+[RF3] O sistema permitirá que o usuário responda a perguntas de múltipla escolha (seleção única) e perguntas de texto livre;
 
 [RF4] O sistema deverá ser capaz de fornecer feedback ao usuário após a resposta de uma pergunta e ao final do processo;
 
+
 ### Requisitos não funcionais
 
-[RNF1] O sistema será uma aplicação web; {este requisito ainda faz sentido? A ideia é que a aplicação esteja online na versão final, mas por enquanto estará localmente}
+[RNF1] O sistema será uma aplicação web; 
 
 [RNF2] O sistema será desenvolvido utilizando o framework Next.js (versão 14.2.3) com a biblioteca Ant Design (versão 5.17.4) para o desenvolvimento da UI e a ORM Prisma (versão 5.17.4) para o gerenciamento do banco de dados;
 
@@ -113,8 +114,9 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 - **/package.json**: Arquivo com os metadados do sistema e suas dependencias (https://materialpublic.imd.ufrn.br/curso/disciplina/3/78/2/3)
 - **/postcss.config.mjs**: Arquivo gerado na inicialização do Next.js para gerenciamento do CSS
 - **/README.md**: Arquivo com as orientações básicas de uso do sistema
-- **/tailwind.config.ts**: Arquivo de confirgurações da biblioteca Tailwind
-- **/tsconfig.json**: Arquivo de confirgurações da biblioteca Tailwind
+- **/tailwind.config.ts**: Arquivo de configurações da biblioteca Tailwind
+- **/tsconfig.json**: Arquivo de configurações da biblioteca Tailwind
+
 
 
 ### Descrição do modelo de dados
@@ -124,7 +126,7 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). 
 A descrição das entidades e atributos está abaixo. Em negrito é o nome da entidade e em itálico os atributos relacionado a ela. 
 
-Quando a descrição do atributo é seguida de colchetes, significa que este atriubto pode ser apenas os tipos descritos entre colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
+Quando a descrição do atributo é seguida de colchetes, significa que este atributo pode ser apenas os tipos descritos entre colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
 
 - **data_variable**: Entidade com as variáveis de dados
   - *id*: Id (incremental) da variável de dado
@@ -152,8 +154,8 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *visualization_id*: Id da visualização relacionada
   - *aggregator*: Agregador do dado ['count',  'frequency', 'percentage']
 - **navigation_rule**: Entidade que controla o fluxo de navegação do usuário
-  - *id*: Id incremntal
-  - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuáirio responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo ser tipo json para que ele poder ser modificado no futuro caso o fluxo das perguntas do sistema mude.
+  - *id*: Id (incremntal) da navegation rule
+  - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuário responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo é ser tipo json para que ele possa ser modificado no futuro caso o fluxo das perguntas do sistema mude.
   - *question_id*: Id da pergunta 
   - *option_id*: Id da opção (se vazio a regra vale para todas as opções da pergunta)
 - **option**: Entidade com as opções das questões
@@ -190,7 +192,7 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *id*: Id (incremental) da variável 
   - *name*: Nome da variável 
   - *mapping_id*: Id do mapping relacionado
-  - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeade nesta versão, mas para adicionar outros é só alterar o enum relacionado
+  - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeada nesta versão, mas para adicionar outros é só alterar o enum relacionado
 - **visualization**: Entidade com as visualizações
   - *id*: Id (incremental) da visualização
   - *name*: Nome da visualização
