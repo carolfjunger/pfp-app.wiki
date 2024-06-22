@@ -304,6 +304,25 @@ npx prisma migrate deploy
 
 **Criando uma nova regra de navegação**
 
+1. Mapear qual a regra de navegação. Se for necessário chamar uma função interna você deve cadastrar uma `action` e se for para seguir para uma outra pergunta deve ser cadastrado um `handleNext`, no atributo `rule`. 
+2. Criar um script SQL para inserir a nova regra de navegação no banco de dados
+```
+INSERT INTO navegation_rule(rule, question_id, option_id)
+VALUES ('{ "action": "função_a_ser_chamada", "handleNext": {"question_id": id_da_proxima_questao }  }', id_da_questão, id_da_opção);
+```
+3. Caso seja cadastrado uma action: Você deve inserir a função/ação no arquivo [src/nagevationsRules/actions.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/actions.ts). Os parametros dela devem ser (optionId, visualizationId) caso a `option` seja do tipo `singleSelect` e (value, visualizationId) caso contrário, sendo value o valor do input. 
+
+A função responsável por chamar a action é:
+```
+export default async function callAction(name : string, params : Array<any>){
+  const values = params.map(str => `\`${str}\``).join(',')
+  return await eval(`${name}(${values})`)
+}
+```
+
+4. Caso tenha sido cadastrado um `handleNext`. É possível passar duas chaves para o `handleNext`: `question_id`, que redireciona o usuário para a próxima questão, e `question_group_id`, que redireciona o usuário para a primeira questão do question_group. Caso queira criar um novo fluxo de redirecionamento basta editar a lógica da função handleNext, no arquivo [src/nagevationsRules/handleNext.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/handleNext.ts).
+
+
 
 
 
