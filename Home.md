@@ -253,6 +253,18 @@ VALUES ('nome_do_topic');
 
 **Criando uma nova pergunta**
 
+1. Definir o texto da nova pergunta 
+2. Criar um script SQL para inserir a nova pergunta no banco de dados
+
+```
+INSERT into question(text, question_group_id)
+VALUES ('texto_da_pergunt', id_do_question_group_criado);
+```
+
+
+
+
+
 
 
 
