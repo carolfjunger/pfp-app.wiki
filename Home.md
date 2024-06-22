@@ -261,6 +261,21 @@ INSERT into question(text, question_group_id)
 VALUES ('texto_da_pergunt', id_do_question_group_criado);
 ```
 
+**Criando uma opção para uma pergunta**
+
+1. Definir o texto e tipo da opção
+  1.1. Hoje os possíveis tipos são: `bigText `(texto longo com multiplas linhas), `text `(texto curto com uma única linha), `number `(apenas números) e `singleSelect` (select único)
+  1.2 Caso sua opção seja `bigText` ou `text` ou `number`, basta deixar o texto da opção como string vazia ('')
+2. Criar um script SQL para inserir a nova opção no banco de dados
+
+```
+INSERT into "option"(text, "type", question_id)
+VALUES ('texto_da_opção', 'singleSelect', id_da_questão);
+```
+
+
+
+
 
 
 
