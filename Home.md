@@ -37,13 +37,15 @@ Então, ela cria o arquivo `lookBack.ts` na pasta `src\nagevationsRules`.
 
 ### Cenário Negativo 1 (i.e. cenário que expõe uma limitação conhecida e esperada do programa)
 
-Maria está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada ela vê uma mensagem dizendo que ela já respondeu esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas alterar aquela pergunta específica, ela fica frustada e recomeça o processo. 
+Maria é uma designer júnior e está usando o programa para aprimorar sua visualização de dados. Ela está respondendo as perguntas até que ela percebe que cometeu um erro em uma pergunta anterior e tenta voltar para a pergunta pelo botão voltar do _browser_. Mas, ao retornar a pergunta desejada, ela vê uma mensagem dizendo que ela já respondeu a esta pergunta e o sistema apresenta duas opções: "Seguir para a próxima pergunta" ou "Recomeçar". Como Maria desejava apenas editar aquela resposta específica, ela fica frustrada e recomeça o processo. 
 
-> Este caso demonstra uma limitação do sistema, pois não foi contemplada nesta versão a possibilidade de o usuário editar sua resposta. Ainda são necessários estudos para determinar como essa funcionalidade seria implementada. O objetivo do sistema não é permitir que o usuário edite suas respostas para se alinhar com o feedback recebido, mas sim usar os feedbacks como suporte para reflexão e, se for pertinente, ajustar sua perspectiva.
+> Este caso demonstra uma limitação do sistema, pois não foi contemplada nesta versão a possibilidade de o usuário editar sua resposta. Ainda são necessários estudos para determinar como essa funcionalidade seria implementada. O objetivo do sistema não é permitir que o usuário edite suas respostas para se alinhar com o feedback recebido, mas sim usar os feedbacks como suporte para reflexão e, se for pertinente, ajustar sua visualização.
+
 
 ### Cenário Negativo 2
 
-Joana é especialista em visualização de dados. Ela está inserindo um novo fluxo de perguntas na ferramenta. Em uma das questões de multipla escolha que ela planejou ela quer deixar uma última opção como texto livre para o usuário incluir alguma opção não planejada por ela. Como no exemplo abaixo: 
+Joana é especialista em visualização de dados e está incorporando um novo fluxo de perguntas na ferramenta. Em uma das questões de múltipla escolha que ela planejou, deseja incluir uma opção com um input de texto livre, permitindo aos usuários inserirem opções não previstas por ela. Como no exemplo abaixo: 
+
 
 ```
 Qual opção se encaixa com sua visualização?
@@ -53,15 +55,16 @@ Qual opção se encaixa com sua visualização?
 () Outra: [     ] -> input com texto livre
 ```
 
-Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'Outra' como `text`. Porém ao rodar o programa para testar o fluxo criado, ela percebeu que a opção 'Outra' aparece como um `singleSelect` normal, sem a opção de adicionar um texto livre ao lado. Joana fica frustada e resolve tirar a pergunta do seu fluxo.
+Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'Outra' como `text`. Porém ao rodar o programa para testar o fluxo criado, ela percebeu que a opção 'Outra' aparece como um `singleSelect` normal, sem a opção de adicionar um texto livre ao lado. Joana fica frustrada e resolve tirar a pergunta do seu fluxo.
 
 > Esse caso mostra uma limitação do programa, apesar do tipo estar relacionado a opção e não a pergunta, neste primeiro momento estamos olhando apenas para o tipo da primeira opção e considerando que esse tipo vale para todas as outras. Temos como objetivo superar essa limitação em versões futuras.
 
 ### Cenário Negativo 3
 
-Clara está respondendo as perguntas relacionadas a sua visualização. Até que após salvar uma respostas aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
+Clara é uma pesquisadora iniciante que está respondendo as perguntas relacionadas a sua visualização. Até que após salvar uma respostas aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
 
 > Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou do lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
+
 
 
 ## Documentação Técnica do Projeto
