@@ -239,6 +239,26 @@ Com os fluxos carregados basta rodar o seguinte comando e o projeto estára roda
 
 ### Usuário que pretende aprimorar o sistema com novos fluxos
 
+Usuários especialista no dominio podem aprimorar o sistema criando novas perguntas para os fluxos já existentes, novos fluxos de perguntas e novas regras de navegação. 
+
+**Criando um novo grupo de perguntas**
+
+1. Definir um tópico/nome para o novo grupo de perguntas
+2. Criar um script SQL para inserir o novo grupo no banco de dados
+
+```
+INSERT INTO question_group(topic)
+VALUES ('nome_do_topic');
+```
+
+**Criando uma nova pergunta**
+
+
+
+
+
+
+
 
 
 
