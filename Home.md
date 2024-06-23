@@ -117,6 +117,10 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
       - **/layout.tsx**: Arquivo de padronização do layout da página
       - **/page.tsx**: Homepage da aplicação
    - **/components/**: Pasta com componentes compartilhados
+      - **/FeedbackModal.tsx**: Componente com a modal de feedback
+      - **/QuestionInput.tsx**: Componente de Questão tipo input
+      - **/QuestionSelect.tsx**: Componente de Questão tipo select
+      - **/uploader.tsx**: Componente de upload
    - **/lib/**: Pasta de com o singleton do prisma
    - **/navegation_rule/**: Pasta com as regras de navegação 
    - **/requests/**: Pasta com as requisições ao banco de dados 
