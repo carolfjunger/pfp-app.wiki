@@ -140,6 +140,7 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 - **/package.json**: Arquivo com os metadados do sistema e suas dependencias (https://materialpublic.imd.ufrn.br/curso/disciplina/3/78/2/3)
 - **/postcss.config.mjs**: Arquivo gerado na inicialização do Next.js para gerenciamento do CSS
 - **/README.md**: Arquivo com as orientações básicas de uso do sistema
+- **/script_inicial.sql**: Arquivo com os scripts iniciais SQL
 - **/tailwind.config.ts**: Arquivo de configurações da biblioteca Tailwind
 - **/tsconfig.json**: Arquivo de configurações da biblioteca Tailwind
 
@@ -265,7 +266,7 @@ Para popular o seu banco local com os fluxos já previstos você deve
 
 ```npx prisma migrate dev --name init ```
 
-3. Para carregar os fluxos já criados basta rodar o script **** **[PREENCHER DEPOIS]**
+3. Para carregar os fluxos já criados basta rodar o script [script_inicial.sql](https://github.com/carolfjunger/pfp-app/blob/main/script_inicial.sql)
 
 
 Com os fluxos carregados basta rodar o seguinte comando e o projeto estára rodando em `http://localhost:3000/`
