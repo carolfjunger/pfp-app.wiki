@@ -225,7 +225,12 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *file*: Arquivo em Base64
   - *graph_types_id*: Id do tipo de gráfico relacionado
   - *user_id*: Id do usuário relacionado
-
+- **_feedbackToreferences**: Entidade com a relação N-N de feedback e referencias
+  - *A*: Id do feedback
+  - *B*: Id da referencia
+- **_graph_typesToquestion_group**: Entidade com a relação N-N de graph types e question group
+  - *A*: Id do graph types
+  - *B*: Id do question group
 
 ## Manual de Utilização para Usuários Contemplados
 
