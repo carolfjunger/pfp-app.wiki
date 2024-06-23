@@ -383,7 +383,25 @@ const handleNavigationRule = async (optionId: number | null, value: string | nul
   }
 ```
 
+**Criando um feedback**
 
+1. Definir a mensagem de feedback, se ela deve aparecer logo após o usuário responder a questão ou não e se ela estará vinculada apenas à uma opção ou à pergunta como um todo.
+2. Criar e rodar um script SQL
+```
+INSERT INTO feedback("text", question_id, option_id, after_question)
+VALUES ('texto_do_feedback', id_da_questão, id_da_opção, TRUE/FALSE);
+```
+3. Caso você queira vincular uma referencia a este feedback: 
+3.1. Criar o script SQL para inserir a referência no banco de dados:
+```
+INSERT INTO "references"(author, title, DOI, url, citation)
+VALUES ('nome_do_autor', 'titulo_da_obra', 'DOI', 'url', '(autor, ano)');
+```
+3.2. Vincular a referência a citação. Como essa é uma ligação N-N, temos a tabela auxilar `_feedbackToreferences` para tratar este caso. 
+```
+INSERT INTO "_feedbackToreferences"(A,B)
+VALUES (id_do_feedback, id_da_referencia);
+```
 
 
 
