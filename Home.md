@@ -105,6 +105,13 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 - **/public/**: Arquivos estáticos acessíveis publicamente
 - **/src/**: Pasta com o todo o gerenciamento do front-end do projeto
    - **/app/**: Pasta de gerenciamento de rotas 
+      - **/feedback/**: Pasta da rota de feedback
+      - **/questionnaire/[questionId]/**: Pasta da rota de cada pergunta do questionário
+      - **/upload/**: Pasta da rota de upload 
+      - **/favicon.ico**: Ícone associado ao site
+      - **/globals.css**: Configurações de css globais da aplicação
+      - **/layout.tsx**: Arquivo de padronização do layout da página
+      - **/page.tsx**: Homepage da aplicação
    - **/components/**: Pasta com componentes compartilhados
    - **/lib/**: Pasta de com o singleton do prisma
    - **/navegation_rule/**: Pasta com as regras de navegação 
