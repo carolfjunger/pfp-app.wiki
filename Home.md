@@ -106,8 +106,12 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 - **/src/**: Pasta com o todo o gerenciamento do front-end do projeto
    - **/app/**: Pasta de gerenciamento de rotas 
       - **/feedback/**: Pasta da rota de feedback
+         - **/page.tsx**: Página rota de feedback
+         - **/utils.ts**: Funções auxiliares da página de feedback
       - **/questionnaire/[questionId]/**: Pasta da rota de cada pergunta do questionário
-      - **/upload/**: Pasta da rota de upload 
+         - **/page.tsx**: Página rota de cada pergunta do questionário
+      - **/upload/**: Pasta da rota de upload
+         - **/page.tsx**: Página rota de cada pergunta de upload
       - **/favicon.ico**: Ícone associado ao site
       - **/globals.css**: Configurações de css globais da aplicação
       - **/layout.tsx**: Arquivo de padronização do layout da página
