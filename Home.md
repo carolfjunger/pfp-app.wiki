@@ -123,8 +123,14 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
       - **/uploader.tsx**: Componente de upload
    - **/lib/**: Pasta de com o singleton do prisma
       - **/prisma.ts**: Arquivo de iniciação do singleton do prisma global
-   - **/navegation_rule/**: Pasta com as regras de navegação 
-   - **/requests/**: Pasta com as requisições ao banco de dados 
+   - **/navegation_rule/**: Pasta com as regras de navegação
+      - **/actions.ts**: Arquivo com as ações das regras de navegação
+      - **/handleNext.ts**: Arquivo que gerencia o fluxo de navegação
+   - **/requests/**: Pasta com as requisições ao banco de dados
+      - **/create.ts**: Arquivo com as requisições ao prisma client do tipo create
+      - **/find.ts**: Arquivo com as requisições ao prisma client do tipo find
+      - **/update.ts**: Arquivo com as requisições ao prisma client do tipo update
+      - **/utils.ts**: Arquivo com as funções auxiliares das requisições
 - **/.env**: Arquivo com as variáveis de ambiente do projeto
 - **/.eslintrc.json**: Arquivo de configuração do ESlint
 - **/.gitignore**: Arquivo que serão ignorados do git
