@@ -121,7 +121,8 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 
 ### Descrição do modelo de dados
 
-(( inserir imagem com o modelo atualizado de dados ))
+![modelo banco de dados](https://github.com/carolfjunger/pfp-app/assets/37667113/014e193d-a178-4981-bf3d-44374eda3be9)
+
 
 O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). 
 A descrição das entidades e atributos está abaixo. Em negrito é o nome da entidade e em itálico os atributos relacionado a ela. 
