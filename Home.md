@@ -122,6 +122,7 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
       - **/QuestionSelect.tsx**: Componente de Questão tipo select
       - **/uploader.tsx**: Componente de upload
    - **/lib/**: Pasta de com o singleton do prisma
+      - **/prisma.ts**: Arquivo de iniciação do singleton do prisma global
    - **/navegation_rule/**: Pasta com as regras de navegação 
    - **/requests/**: Pasta com as requisições ao banco de dados 
 - **/.env**: Arquivo com as variáveis de ambiente do projeto
