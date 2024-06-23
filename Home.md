@@ -104,7 +104,11 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
    - **/schema.prisma**: Arquivo com o esquema do banco de dados
 - **/public/**: Arquivos estáticos acessíveis publicamente
 - **/src/**: Pasta com o todo o gerenciamento do front-end do projeto
-   - preencher quando avançar mais para não ter retrabalho 
+   - **/app/**: Pasta de gerenciamento de rotas 
+   - **/components/**: Pasta com componentes compartilhados
+   - **/lib/**: Pasta de com o singleton do prisma
+   - **/navegation_rule/**: Pasta com as regras de navegação 
+   - **/requests/**: Pasta com as requisições ao banco de dados 
 - **/.env**: Arquivo com as variáveis de ambiente do projeto
 - **/.eslintrc.json**: Arquivo de configuração do ESlint
 - **/.gitignore**: Arquivo que serão ignorados do git
