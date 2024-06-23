@@ -168,7 +168,6 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *text*: Texto da questão
   - *is_first_question*: Booleano que indica se é a primeira questão do grupo
   - *question_group_id*: Id do grupo de questão relacionado
-  - *question_vars*: ???? cai ??????
 - **question_group**: Entidade com os grupos de questões
   - *id*: Id (incremental) do grupo de questão
   - *topic*: Tópico relacionado a questão
