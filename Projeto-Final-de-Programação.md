@@ -270,6 +270,74 @@ Com os fluxos carregados basta rodar o seguinte comando e o projeto estára roda
 ` npm run dev `
 
 
+**Cenários ilustrados**
+
+Nesta secção iremos ilustrar alguns dos possíveis cenários de uso do sistema para auxiliar usuários que possam ter alguma dúvida.
+
+1. Página inicial => Nome do usuário
+
+![Captura de tela 2024-06-24 125903](https://github.com/carolfjunger/pfp-app/assets/37667113/e4bacac5-6642-4fd3-b952-b4e127a1ba01)
+ 
+Exemplo preenchido: 
+
+![Captura de tela 2024-06-24 125940](https://github.com/carolfjunger/pfp-app/assets/37667113/56a86483-a8bb-4177-86f5-244a934eb168)
+
+2. Página de upload de imagem
+
+![Captura de tela 2024-06-24 125952](https://github.com/carolfjunger/pfp-app/assets/37667113/922c7377-5a57-4a00-a080-54d5b1d0c59b)
+
+Exemplo preenchido: 
+
+![Captura de tela 2024-06-24 130029](https://github.com/carolfjunger/pfp-app/assets/37667113/c03dc3f9-b7ae-4404-9d69-9531619f22e9)
+
+3. Página com pergunta exemplo do tipo `bigText`
+
+![Captura de tela 2024-06-24 130045](https://github.com/carolfjunger/pfp-app/assets/37667113/4b9801f4-8a07-4d3d-93fd-e9bb0072088b)
+
+Exemplo preenchido: 
+
+![Captura de tela 2024-06-24 130107](https://github.com/carolfjunger/pfp-app/assets/37667113/63485676-ea7c-427a-b21b-275e64ae75c9)
+
+4. Página com pergunta exemplo do tipo `number`
+
+![Captura de tela 2024-06-24 130134](https://github.com/carolfjunger/pfp-app/assets/37667113/96239f89-1255-456e-b9ff-ac0ca77fc505)
+
+Exemplo preenchido: 
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/e078da8e-6327-4398-b8de-b6bc7a58af46)
+
+5. Modal de feedback com referência
+
+![Captura de tela 2024-06-24 130153](https://github.com/carolfjunger/pfp-app/assets/37667113/4101e797-4354-4af1-981f-d59aabdb89c8)
+
+6. Página com pergunta exemplo do tipo `singleSelect`
+
+![Captura de tela 2024-06-24 130208](https://github.com/carolfjunger/pfp-app/assets/37667113/b4669438-6555-48d9-84f4-a590918fecbd)
+
+Exemplo preenchido: 
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/9be99708-68d3-49d9-afeb-8cdd8d3471ba)
+
+7. Modal de feedback sem referência
+
+![Captura de tela 2024-06-24 130218](https://github.com/carolfjunger/pfp-app/assets/37667113/6983bd0c-a236-4ee6-b74a-23ff6be218c5)
+
+8. Página com pergunta exemplo do tipo `text`
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/c7720a54-abd2-4e70-b903-1c75b065c1bb)
+
+Exemplo preenchido:
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/b0f305bc-900b-42da-bc33-602df488530d)
+
+9. Página com os feedbacks finais
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/5ec62bea-efc9-458a-8499-9e261e43cdd1)
+
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/81a15d0b-9339-4830-9400-7f9dc56ac8f7)
+
+
+
 
 ### Usuário que pretende aprimorar o sistema com novos fluxos
 
