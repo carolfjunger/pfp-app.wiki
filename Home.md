@@ -409,6 +409,8 @@ VALUES (id_do_feedback, id_da_referencia);
 
 O conteúdo inserido na ferramenta foi baseado em uma pequena pesquisa anterior, mas ele não revela o conteúdo final do sistema. O objetivo foi criar um fluxo de navegação aberto em que depois da revisão de literatura, que está em curso, ou caso algum outro pesquisador deseje utilizar o sistema, possa ser simples criar um novo fluxo e/ou uma nova regra de navegação.
 
+Hoje, o feedback é apresentado para cada questão e/ou opção. No caso das questões de multipla escolha, o feedback é apresentado de acordo com a opção, mas no caso de questões do tipo input, não existe uma validação da resposta antes de apresentar o feedback (ele sempre aparece após o usuário responder a pergunta), no futuro pretendemos inserir uma validação na resposta para o feedback aparecer de acordo com o que o usuário respondeu. 
+
 O conteúdo atual segue um fluxo de árvore/floresta, com as perguntas definidas como a imagem abaixo. Cada árvore delimitada por um retangulo pontilhado  é um `question_group`, a saída está sempre para a primeira questão do grupo seguinte. A cor preta indica início e fim dos fluxos. A cor amarela é uma pergunta. A cor azul é um feedback. E, a cor cinza são as referências vinculadas ao feedback. 
 
 ![arvore de perguntas PFP](https://github.com/carolfjunger/pfp-app/assets/37667113/19e35232-41af-4179-8075-cb902afa4770)
