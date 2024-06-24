@@ -4,10 +4,6 @@ O objetivo deste programa é fornecer apoio ao usuário na avaliação de visual
 
 Esse projeto é uma Prova de Conceito com objetivo de validar a estrutura e mecanismo da ferramenta. O foco no desenvolvimento foi construir o mecanismo da ferramenta para que depois possam ser populados diferentes tipos de dados. Como trabalhos futuros temos uma revisão de literatura, que já está em curso, para que sejam inseridos dados relacionados à aspectos éticos e morais de visualizações de dados. Esta é a primeira versão do programa. Após o desenvolvimento da pesquisa de mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
 
-
-
-
-
 ## Visão de Projeto
 
 ### Cenário Positivo 1 (i.e. cenário que dá certo)
@@ -408,6 +404,18 @@ VALUES ('nome_do_autor', 'titulo_da_obra', 'DOI', 'url', '(autor, ano)');
 INSERT INTO "_feedbackToreferences"(A,B)
 VALUES (id_do_feedback, id_da_referencia);
 ```
+
+## Observações sobre o conteúdo
+
+O conteúdo inserido na ferramenta foi baseado em uma pequena pesquisa anterior, mas ele não revela o conteúdo final do sistema. O objetivo foi criar um fluxo de navegação aberto em que depois da revisão de literatura, que está em curso, ou caso algum outro pesquisador deseje utilizar o sistema, possa ser simples criar um novo fluxo e/ou uma nova regra de navegação.
+
+O conteúdo atual segue um fluxo de árvore/floresta, com as perguntas definidas como a imagem abaixo. Cada árvore delimitada por um retangulo pontilhado  é um `question_group`, a saída está sempre para a primeira questão do grupo seguinte. A cor preta indica início e fim dos fluxos. A cor amarela é uma pergunta. A cor azul é um feedback. E, a cor cinza são as referências vinculadas ao feedback. 
+
+![arvore de perguntas PFP](https://github.com/carolfjunger/pfp-app/assets/37667113/19e35232-41af-4179-8075-cb902afa4770)
+
+
+
+
 
 
 
