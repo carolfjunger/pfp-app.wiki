@@ -16,7 +16,7 @@ Joana é especialista em visualização de dados. Ela deseja aprimorar a ferrame
 
 ### Cenário Positivo 3
 
-Laura é especialista em visualização de dados e quer criar um novo fluxo relacionado a variáveis visuais da visualização. Em uma das perguntas é necessário criar uma ação para criar uma variável visual no banco de dados e mapeá-la com a visualização. Laura abre então o arquivo `actions.ts` e cria a função `saveVisualVariable`. Então, ela cria uma regra de navegação (`navegation_rule`) no banco com atributo rule igual a  `{"action": "saveVisualVarible"} e vinculá-la a respectiva pergunta e opção, através de um script SQL.  Então, ela roda o projeto e valida que a variável visual foi criada, após responder a pergunta.
+Laura é especialista em visualização de dados e quer criar um novo fluxo relacionado a variáveis visuais da visualização. Em uma das perguntas é necessário criar uma ação para criar uma variável visual no banco de dados e mapeá-la com a visualização. Laura abre então o arquivo `actions.ts` e cria a função `saveVisualVariable`. Então, ela cria uma regra de navegação (`navegation_rule`) no banco com atributo rule igual a  `{"action": "saveVisualVarible"}` e vinculá-la a respectiva pergunta e opção, através de um script SQL.  Então, ela roda o projeto e valida que a variável visual foi criada, após responder a pergunta.
 
 <!--- ### Cenário Positivo 3
 
@@ -40,7 +40,7 @@ Maria é uma designer júnior e está usando o programa para aprimorar sua visua
 
 ### Cenário Negativo 2
 
-Joana é especialista em visualização de dados e está incorporando um novo fluxo de perguntas na ferramenta. Em uma das questões de múltipla escolha que ela planejou, deseja incluir uma opção com um input de texto livre, permitindo aos usuários inserirem opções não previstas por ela. Como no exemplo abaixo: 
+Joana é especialista em visualização de dados e está incorporando um novo fluxo de perguntas na ferramenta. Em uma das questões de múltipla escolha que ela planejou, deseja incluir uma opção com um input de texto livre, permitindo que os usuários inseriram opções não previstas por ela. Como no exemplo abaixo: 
 
 
 ```
@@ -59,9 +59,7 @@ Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'O
 
 Clara é uma pesquisadora iniciante que está respondendo as perguntas relacionadas a sua visualização. Até que após salvar uma respostas aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
 
-> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou do lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
-
-
+> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou no lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
 
 ## Documentação Técnica do Projeto
 
@@ -107,7 +105,7 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
       - **/questionnaire/[questionId]/**: Pasta da rota de cada pergunta do questionário
          - **/page.tsx**: Página rota de cada pergunta do questionário
       - **/upload/**: Pasta da rota de upload
-         - **/page.tsx**: Página rota de cada pergunta de upload
+         - **/page.tsx**: Página rota de upload
       - **/favicon.ico**: Ícone associado ao site
       - **/globals.css**: Configurações de css globais da aplicação
       - **/layout.tsx**: Arquivo de padronização do layout da página
@@ -150,7 +148,7 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). 
 A descrição das entidades e atributos está abaixo. Em negrito é o nome da entidade e em itálico os atributos relacionado a ela. 
 
-Quando a descrição do atributo é seguida de colchetes, significa que este atributo pode ser apenas os tipos descritos entre colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
+Quando a descrição do atributo é seguida de colchetes, significa que este atributo só pode ser os tipos descritos entre os colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
 
 - **data_variable**: Entidade com as variáveis de dados
   - *id*: Id (incremental) da variável de dado
@@ -170,7 +168,7 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
   - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
   - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados (se 'true' é ordenado, se não, não é)
-- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e/ou com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
+- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
   - *id*: Id (incremental) do mapping
   - *data_variable_id*: Id da variável de dado relacionada
   - *visual_variable_id*: Id da variável de visual relacionada
@@ -197,7 +195,7 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *topic*: Tópico relacionado a questão
 - **references**: Entidade com as referências usadas nos feedbacks
   - *id*: Id (incremental) da referência
-  - *author*: Nome dos autores (cadastrar separado por virgula) 
+  - *author*: Nome dos autores (cadastrar separado por virgula caso tenha mais de um autor) 
   - *title*: Título da publicação
   - *DOI*: Digital Object Identifier (https://www.doi.org/)
   - *url*: URL da publicação 
@@ -215,7 +213,7 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *id*: Id (incremental) da variável 
   - *name*: Nome da variável 
   - *mapping_id*: Id do mapping relacionado
-  - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeada nesta versão, mas para adicionar outros é só alterar o enum relacionado
+  - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeada nesta versão, mas para adicionar outros é só alterar o ``enum`` relacionado
 - **visualization**: Entidade com as visualizações
   - *id*: Id (incremental) da visualização
   - *name*: Nome da visualização
@@ -341,7 +339,7 @@ Exemplo preenchido:
 
 ### Usuário que pretende aprimorar o sistema com novos fluxos
 
-Usuários especialista no dominio podem aprimorar o sistema criando novas perguntas para os fluxos já existentes, novos fluxos de perguntas e novas regras de navegação. 
+Usuários especialista no domínio podem aprimorar o sistema criando novas perguntas para os fluxos já existentes, novos fluxos de perguntas e novas regras de navegação. 
 
 **Criando um novo grupo de perguntas**
 
