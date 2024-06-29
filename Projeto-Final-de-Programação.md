@@ -300,15 +300,17 @@ Exemplo preenchido:
 
 4. Página com pergunta exemplo do tipo `number`
 
-![Captura de tela 2024-06-24 130134](https://github.com/carolfjunger/pfp-app/assets/37667113/96239f89-1255-456e-b9ff-ac0ca77fc505)
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/47d29516-de4b-4c98-b61c-b5180b87f833)
+
 
 Exemplo preenchido: 
 
-![image](https://github.com/carolfjunger/pfp-app/assets/37667113/e078da8e-6327-4398-b8de-b6bc7a58af46)
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/03c709cf-5c57-456f-854d-4c2d857553ea)
+
 
 5. Modal de feedback com referência
 
-![Captura de tela 2024-06-24 130153](https://github.com/carolfjunger/pfp-app/assets/37667113/4101e797-4354-4af1-981f-d59aabdb89c8)
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/5d5d8558-9db5-443d-aaaa-028181dd4409)
 
 6. Página com pergunta exemplo do tipo `singleSelect`
 
@@ -324,11 +326,11 @@ Exemplo preenchido:
 
 8. Página com pergunta exemplo do tipo `text`
 
-![image](https://github.com/carolfjunger/pfp-app/assets/37667113/c7720a54-abd2-4e70-b903-1c75b065c1bb)
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/c63ce768-3dc4-41dd-a03b-5bf476008025)
 
 Exemplo preenchido:
 
-![image](https://github.com/carolfjunger/pfp-app/assets/37667113/b0f305bc-900b-42da-bc33-602df488530d)
+![image](https://github.com/carolfjunger/pfp-app/assets/37667113/aaa4f097-29da-4a5c-91ea-e482b5402697)
 
 9. Página com os feedbacks finais
 
@@ -482,7 +484,7 @@ Hoje, o feedback é apresentado para cada questão e/ou opção. No caso das que
 
 O conteúdo atual segue um fluxo de árvore/floresta, com as perguntas definidas como a imagem abaixo. Cada árvore delimitada por um retângulo pontilhado  é um `question_group`; a saída está sempre apontando para a primeira questão do grupo seguinte. A cor preta indica início e fim dos fluxos. A cor amarela é uma pergunta. A cor azul é um feedback. E a cor cinza são as referências vinculadas ao feedback. 
 
-![arvore de perguntas PFP](https://github.com/carolfjunger/pfp-app/assets/37667113/19e35232-41af-4179-8075-cb902afa4770)
+![arvore de perguntas PFP_final](https://github.com/carolfjunger/pfp-app/assets/37667113/e988bb6a-fae2-445a-8755-724110f43d81)
 
 
 
