@@ -1,14 +1,14 @@
 ## Breve Descrição
 
-O objetivo deste programa é fornecer apoio ao usuário na avaliação de visualizações de dados. Nele, o usuário carrega a imagem da sua visualização e responde a uma série de perguntas sobre o seu gráfico. A partir das respostas, são gerados feedbacks para que o usuário reflita sobre sua visualização. Os principais usuários deste programa são designers e pesquisadores, iniciantes ou com pouco conhecimento, que trabalham diretamente com visualizações de dados. Além disso, a ferramenta pode ser populada com novas questões e feedbacks para serem avaliados. Neste caso, os usuários serão cientistas de dados, designers e pesquisadores da área de visualizações de dados especialistas no domínio.
+O objetivo deste programa é fornecer apoio ao usuário na avaliação de visualizações de dados. Nele, o usuário carrega a imagem da sua visualização e responde a uma série de perguntas sobre o seu gráfico. A partir das respostas, são gerados feedbacks para que o usuário reflita sobre sua visualização. Os principais usuários deste programa são designers e pesquisadores, iniciantes ou com pouco conhecimento, que trabalham diretamente com visualizações de dados. Além disso, a ferramenta pode ser populada com novas questões e feedbacks para serem avaliados. Neste caso, os usuários serão cientistas de dados, designers e pesquisadores da área de visualização de dados e especialistas no domínio.
 
-Esse projeto é uma Prova de Conceito com objetivo de validar a estrutura e mecanismo da ferramenta. O foco no desenvolvimento foi construir o mecanismo da ferramenta para que depois possam ser populados diferentes tipos de dados. Como trabalhos futuros temos uma revisão de literatura, que já está em curso, para que sejam inseridos dados relacionados à aspectos éticos e morais de visualizações de dados. Esta é a primeira versão do programa. Após o desenvolvimento da pesquisa de mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
+Este projeto é uma Prova de Conceito com objetivo de validar a estrutura e mecanismo da ferramenta. O foco no desenvolvimento foi construir o mecanismo da ferramenta para que depois possam ser populados diferentes tipos de dados. Como trabalhos futuros temos uma revisão de literatura, que já está em curso, para que sejam inseridos dados relacionados a aspectos éticos e morais de visualizações de dados. Esta é a primeira versão do programa. Durante o desenvolvimento da pesquisa de Mestrado, serão incluídas novas perguntas e novos feedbacks para aprimoramento.
 
 ## Visão de Projeto
 
 ### Cenário Positivo 1 (i.e. cenário que dá certo)
 
-Maria é uma designer júnior e está usando o programa para aprimorar sua visualização de dados. Ela abre a ferramenta já configurada em seu computador e começa o processo. Primeiro ela preenche o seu nome de usuário, depois sobe a imagem da sua visualização e define um nome para ela. A partir daí, ela segue um fluxo respondendo diversas perguntas relacionadas a sua visualização. Até que ela chega à pergunta sobre se sua visualização possui um título. Ao responder "Não" aparece uma modal em sua tela indicando que é importante que uma visualização tenha um título. Então, ela avança e é redirecionada para a página final com os feedbacks. Ela reflete sobre as informações e altera o que achar relevante em sua visualização com intuito de aprimorá-la.
+Maria é uma designer júnior e está usando o programa para aprimorar sua visualização de dados. Ela abre a ferramenta já configurada em seu computador e começa o processo. Primeiro ela preenche o seu nome de usuário, depois sobe a imagem da sua visualização e define um nome para ela. A partir daí, ela segue um fluxo respondendo diversas perguntas relacionadas à sua visualização. Ela chega à pergunta sobre se sua visualização possui um título. Ao responder "Não", aparece uma modal em sua tela indicando que é importante que uma visualização tenha um título. Então, ela avança e é redirecionada para a página final com os feedbacks. Ela reflete sobre as informações e altera o que achar relevante em sua visualização com intuito de aprimorá-la.
 
 ### Cenário Positivo 2
 
@@ -16,7 +16,7 @@ Joana é especialista em visualização de dados. Ela deseja aprimorar a ferrame
 
 ### Cenário Positivo 3
 
-Laura é especialista em visualização de dados e quer criar um novo fluxo relacionado a variáveis visuais da visualização. Em uma das perguntas é necessário criar uma ação para criar uma variável visual no banco de dados e mapeá-la com a visualização. Laura abre então o arquivo `actions.ts` e cria a função `saveVisualVariable`. Então, ela cria uma regra de navegação (`navegation_rule`) no banco com atributo rule igual a  `{"action": "saveVisualVarible"}` e vinculá-la a respectiva pergunta e opção, através de um script SQL.  Então, ela roda o projeto e valida que a variável visual foi criada, após responder a pergunta.
+Laura é especialista em visualização de dados e quer criar um novo fluxo relacionado a variáveis visuais da visualização. Em uma das perguntas, é necessário criar uma ação para criar uma variável visual no banco de dados e mapeá-la com a visualização. Laura abre então o arquivo `actions.ts` e cria a função `saveVisualVariable`. Então, ela cria uma regra de navegação (`navigation_rule`) no banco com atributo rule igual a  `{"action": "saveVisualVariable"}` e vincula-la à respectiva pergunta e opção, através de um script SQL.  Então, ela roda o projeto e valida que a variável visual foi criada, após responder a pergunta.
 
 <!--- ### Cenário Positivo 3
 
@@ -51,15 +51,15 @@ Qual opção se encaixa com sua visualização?
 () Outra: [     ] -> input com texto livre
 ```
 
-Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'Outra' como `text`. Porém ao rodar o programa para testar o fluxo criado, ela percebeu que a opção 'Outra' aparece como um `singleSelect` normal, sem a opção de adicionar um texto livre ao lado. Joana fica frustrada e resolve tirar a pergunta do seu fluxo.
+Ela cadastrou a opção xxx, yyy e zzz como o tipo `singleSelect` e a opção 'Outra' como `text`. Porém, ao rodar o programa para testar o fluxo criado, ela percebeu que a opção 'Outra' aparece como um `singleSelect` normal, sem a opção de adicionar um texto livre ao lado. Joana fica frustrada e resolve tirar a pergunta do seu fluxo.
 
-> Esse caso mostra uma limitação do programa, apesar do tipo estar relacionado a opção e não a pergunta, neste primeiro momento estamos olhando apenas para o tipo da primeira opção e considerando que esse tipo vale para todas as outras. Temos como objetivo superar essa limitação em versões futuras.
+> Esse caso mostra uma limitação do programa. Apesar do tipo estar relacionado a opção e não a pergunta, neste primeiro momento estamos olhando apenas para o tipo da primeira opção e considerando que esse tipo vale para todas as outras. Temos como objetivo superar essa limitação em versões futuras.
 
 ### Cenário Negativo 3
 
-Clara é uma pesquisadora iniciante que está respondendo as perguntas relacionadas a sua visualização. Até que após salvar uma respostas aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
+Clara é uma pesquisadora iniciante que está respondendo as perguntas relacionadas a sua visualização. Após salvar uma resposta aparece uma mensagem de erro e a única opção que o sistema oferece a ela é recomeçar o processo. 
 
-> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou no lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar, esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
+> Não foram feitos testes suficientes que mapeiem todos os erros possíveis que possam ocorrer no sistema. Hoje, caso ocorra um erro, seja no banco de dados ou no lado do cliente, o sistema mostra apenas uma mensagem de erro e oferece a opção de recomeçar; esta é uma limitação do sistema. Para trabalhos futuros pretendemos validar as respostas do usuário antes de salvar e mapear mais erros para melhorar a experiência do usuário.
 
 ## Documentação Técnica do Projeto
 
@@ -148,38 +148,38 @@ O sistema segue o modelo padrão sugerido pelo framework Next.js.
 O esquema está definido também no arquivo [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma). 
 A descrição das entidades e atributos está abaixo. Em negrito é o nome da entidade e em itálico os atributos relacionado a ela. 
 
-Quando a descrição do atributo é seguida de colchetes, significa que este atributo só pode ser os tipos descritos entre os colchetes. Isso pode ser alterado por um futuro desenvolvedor, basta modificar o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguir este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
+Quando a descrição do atributo é seguida de colchetes, isso significa que este atributo só pode ser os tipos descritos entre os colchetes. Isso pode ser alterado por um futuro desenvolvedor, modificando o [schema.prisma](https://github.com/carolfjunger/pfp-app/blob/main/prisma/schema.prisma) e seguindo este [tutorial](https://www.prisma.io/docs/orm/prisma-migrate) para realizar as alterações diretamente no seu banco.
 
 - **data_variable**: Entidade com as variáveis de dados
   - *id*: Id (incremental) da variável de dado
   - *name*: Nome da variável de dado
   - *data_type*: Tipo da variável de dado ['categoric', 'numeric' ou 'timeseries']
-  - *mapping_id*: Id do mapping relacionado
+  - *mapping_id*: Id do mapeamento relacionado
   - *ordered*: Valor que indica se o dado está ordenado ['descending', 'ascending', 'notOrdered', NULL]
 - **feedback**: Entidade com os feedbacks
   - *id*: Id (incremental) do feedback
   - *text*: Texto da mensagem de feedback
   - *option_id*:  Id da opção relacionada
   - *question_id*: Id da questão relacionada
-  - *after_question*: Booleano indicando se o feedback aparece depois da pergunta ou não (se 'true' aparece, se não não aparece)
+  - *after_question*: Booleano indicando se o feedback aparece depois da pergunta ou não (se 'true', aparece; senão, não aparece)
 - **graph_types**: Entidade com os tipos de gráficos
   - *id*: Id (incremental) do tipo de gráfico
   - *name*: Nome do tipo de gráfico
   - *graph_data_types_option*: Tipo das variáveis do gráfico ['numeric', 'categoric', 'numeric and categoric', 'timeseries']
   - *number_of_variables*: Quantas varáveis podem ter no gráfico ['single',  'multiple']
-  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados (se 'true' é ordenado, se não, não é)
-- **mapping**: O objetivo dessa entidade é fazer o link entre as variáveis de dados e visuais entre si e com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
-  - *id*: Id (incremental) do mapping
+  - *ordered*: Booleano indicando se o dados do gráfico devem ser ordenados (se 'true', é ordenado; senão, não é)
+- **mapping**: O objetivo dessa entidade é fazer a ligação entre as variáveis de dados e visuais entre si e com a visualização. Sempre deve estar relacionado a uma variável, ou seja, data_variable_id ou visual_variable_id não podem ser nulos juntos.
+  - *id*: Id (incremental) do mapeamento
   - *data_variable_id*: Id da variável de dado relacionada
   - *visual_variable_id*: Id da variável de visual relacionada
-  - *variables_type*: Tipo da variável ['nominal', 'ordinal', 'generic', 'informative']*Esse tipo vale para variáveis de dado e visuais 
+  - *variables_type*: Tipo da variável ['nominal', 'ordinal', 'generic', 'informative']
   - *visualization_id*: Id da visualização relacionada
   - *aggregator*: Agregador do dado ['count',  'frequency', 'percentage']
 - **navigation_rule**: Entidade que controla o fluxo de navegação do usuário
-  - *id*: Id (incremntal) da navegation rule
+  - *id*: Id (incremental) da navigation rule
   - *rule*: Campo tipo json para gerenciamento da navegação do usuário. Hoje ele pode ter duas chaves: **action**: nome da função que será chamada após o usuário responder uma pergunta e **handleNext**: json com um *question_id* ou *question_group_id* que redireciona o usuário para essa pergunta ou grupo de perguntas. A ideia desse campo é ser tipo json para que ele possa ser modificado no futuro caso o fluxo das perguntas do sistema mude.
   - *question_id*: Id da pergunta 
-  - *option_id*: Id da opção (se vazio a regra vale para todas as opções da pergunta)
+  - *option_id*: Id da opção (se vazio, a regra vale para todas as opções da pergunta)
 - **option**: Entidade com as opções das questões
   - *id*: Id (incremental) da opção
   - *text*: Texto da opção, se tiver.
@@ -188,31 +188,31 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
 - **question**: Entidade com as questões
   - *id*: Id (incremental) da questão
   - *text*: Texto da questão
-  - *is_first_question*: Booleano que indica se é a primeira questão do grupo
+  - *is_first_question*: Booleano, que indica se é a primeira questão do grupo
   - *question_group_id*: Id do grupo de questão relacionado
 - **question_group**: Entidade com os grupos de questões
   - *id*: Id (incremental) do grupo de questão
-  - *topic*: Tópico relacionado a questão
+  - *topic*: Tópico relacionado à questão
 - **references**: Entidade com as referências usadas nos feedbacks
   - *id*: Id (incremental) da referência
-  - *author*: Nome dos autores (cadastrar separado por virgula caso tenha mais de um autor) 
+  - *author*: Nome dos autores (cadastrar separado por vírgula, caso tenha mais de um autor) 
   - *title*: Título da publicação
   - *DOI*: Digital Object Identifier (https://www.doi.org/)
   - *url*: URL da publicação 
   - *citation*: Forma de referenciar a publicação (o formato usado hoje é "(Sobrenomes, Ano)")
 - **user_answer**: Entidade com as respostas do usuário 
   - *id*: Id (incremental) da resposta
-  - *option_id*: Id da opção relacionado
-  - *question_id*: Id da questão relacionado
+  - *option_id*: Id da opção relacionada
+  - *question_id*: Id da questão relacionada
   - *user_id*: Id do usuário relacionado
   - *value*: Texto da questão 
-- **user**: Entidade com os usuário 
+- **user**: Entidade com os usuários 
   - *id*: Id (incremental) do usuário
   - *name*: Nome do usuário
 - **visual_variable**: Entidade com as variáveis visuais
   - *id*: Id (incremental) da variável 
   - *name*: Nome da variável 
-  - *mapping_id*: Id do mapping relacionado
+  - *mapping_id*: Id do mapeamento relacionado
   - *type*: Tipo da variável ['title'] * Esse foi o único tipo mapeada nesta versão, mas para adicionar outros é só alterar o ``enum`` relacionado
 - **visualization**: Entidade com as visualizações
   - *id*: Id (incremental) da visualização
@@ -220,11 +220,11 @@ Quando a descrição do atributo é seguida de colchetes, significa que este atr
   - *file*: Arquivo em Base64
   - *graph_types_id*: Id do tipo de gráfico relacionado
   - *user_id*: Id do usuário relacionado
-- **_feedbackToreferences**: Entidade com a relação N-N de feedback e referencias
+- **_feedbackToreferences**: Entidade com a relação N-N de feedback e referências
   - *A*: Id do feedback
-  - *B*: Id da referencia
+  - *B*: Id da referência
 - **_graph_typesToquestion_group**: Entidade com a relação N-N de graph types e question group
-  - *A*: Id do graph types
+  - *A*: Id do tipo do gráfigo
   - *B*: Id do question group
 
 ## Manual de Utilização para Usuários Contemplados
@@ -240,32 +240,34 @@ Para utilizar o sistema é necessário que você clone este repositório localme
 Rode os seguintes comandos na sua linha de comando
 
 
-1. Clone este repositório
+1. Clone este repositório:
 
 ```git clone git@github.com:carolfjunger/pfp-app.git```
 
-2. Instale as dependencias necessárias
+2. Instale as dependências necessárias:
 
 ```npm install```
 
-Para popular o seu banco local com os fluxos já previstos você deve
+Para popular o seu banco local com os fluxos já previstos, você deve:
 
-1. Criar um arquivo `.env ` e adicionar a variável de ambiente DATABASE_URL no seguinte formato `postgresql://USER:PASSWORD@HOST:PORT/DATABASE?schema=SCHEMA` como o exemplo abaixo:
+1. Criar um arquivo `.env ` e adicionar a variável de ambiente DATABASE_URL no seguinte formato `postgresql://USER:PASSWORD@HOST:PORT/DATABASE?schema=SCHEMA`, como no exemplo abaixo:
 
 **.env**
 
 ```DATABASE_URL=your url" ```
 
-2. Para popular o banco com o modelo de dados basta rodar o seguinte comando
+2. Para popular o banco com o modelo de dados, execute o seguinte comando:
 
 ```npx prisma migrate dev --name init ```
 
-3. Para carregar os fluxos já criados basta rodar o script [script_inicial.sql](https://github.com/carolfjunger/pfp-app/blob/main/script_inicial.sql)
+3. Para carregar os fluxos já criados, execute o script [script_inicial.sql](https://github.com/carolfjunger/pfp-app/blob/main/script_inicial.sql)
 
 
-Com os fluxos carregados basta rodar o seguinte comando e o projeto estára rodando em `http://localhost:3000/`
+4. Com os fluxos carregados, execute o seguinte comando:
 
 ` npm run dev `
+
+Acesse o app em: `http://localhost:3000/`
 
 
 **Cenários ilustrados**
@@ -365,7 +367,7 @@ VALUES ('texto_da_pergunt', id_do_question_group_criado);
 
 1. Definir o texto e tipo da opção
 
-  1.1. Hoje os possíveis tipos são: `bigText `(texto longo com multiplas linhas), `text `(texto curto com uma única linha), `number `(apenas números) e `singleSelect` (select único)
+  1.1. Hoje os possíveis tipos são: `bigText `(texto longo com múltiplas linhas), `text `(texto curto com uma única linha), `number `(apenas números) e `singleSelect` (select único)
 
   1.2 Caso sua opção seja `bigText` ou `text` ou `number`, basta deixar o texto da opção como string vazia ('')
 
@@ -391,26 +393,26 @@ enum option_type {
   novo_tipo
 }
 ```
-   1.2. Abra a linha de comando e rodar o comando abaixo. Ele criará e rodará o script sql para fazer a alterção necessária no banco de dados 
+   1.2. Abra a linha de comando e execute o comando abaixo. Ele criará e rodará o script sql para fazer a alteração necessária no banco de dados 
 ```
 npx prisma migrate dev --name add_new_option_type
 npx prisma migrate deploy
 ``` 
 
-2. Alterar o código para ele lidar com esse novo tipo de opção
+2. Altere o código para ele lidar com esse novo tipo de opção
 
-2.1. Abra o arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx). Caso o seu novo tipo seja um Select ou Input diferente, basta editar os componentes `QuestionSelect` ou  `QuestionInput` para aceitar o seu novo tipo criado. Se não, você deve criar um novo componente para o seu novo tipo, sugerimos que você duplique o arquivo `QuestionSelect` ou  `QuestionInput` e adpate-o para o seu novo tipo. Eles ficam na pasta [src/components](https://github.com/carolfjunger/pfp-app/tree/main/src/components)
+2.1. Abra o arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx). Caso o seu novo tipo seja um Select ou Input diferente, basta editar os componentes `QuestionSelect` ou  `QuestionInput` para aceitar o seu novo tipo criado. Senão, você deve criar um novo componente para o seu novo tipo. Sugerimos que você duplique o arquivo `QuestionSelect` ou  `QuestionInput` e adpate-o para o seu novo tipo. Eles ficam na pasta [src/components](https://github.com/carolfjunger/pfp-app/tree/main/src/components)
  
 
 **Criando uma nova regra de navegação**
 
-1. Mapear qual a regra de navegação. Se for necessário chamar uma função interna você deve cadastrar uma `action` e se for para seguir para uma outra pergunta deve ser cadastrado um `handleNext`, no atributo `rule`. 
-2. Criar um script SQL para inserir a nova regra de navegação no banco de dados
+1. Mapeie qual a regra de navegação. Se for necessário chamar uma função interna, você deve cadastrar uma `action` e, se for para seguir para uma outra pergunta, deve ser cadastrado um `handleNext`, no atributo `rule`. 
+2. Crie um script SQL para inserir a nova regra de navegação no banco de dados
 ```
 INSERT INTO navegation_rule(rule, question_id, option_id)
 VALUES ('{ "action": "função_a_ser_chamada", "handleNext": {"question_id": id_da_proxima_questao }  }', id_da_questão, id_da_opção);
 ```
-3. Caso seja cadastrado uma action: Você deve inserir a função/ação no arquivo [src/nagevationsRules/actions.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/actions.ts). Os parametros dela devem ser (optionId, visualizationId) caso a `option` seja do tipo `singleSelect` e (value, visualizationId) caso contrário, sendo value o valor do input. 
+3. Caso seja cadastrada uma action: Você deve inserir a função/ação no arquivo [src/nagevationsRules/actions.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/actions.ts). Os parâmetros dela devem ser (optionId, visualizationId), caso a `option` seja do tipo `singleSelect` e (value, visualizationId). Caso contrário, deve ser value o valor do input. 
 
 A função responsável por chamar a action é:
 ```
@@ -420,11 +422,11 @@ export default async function callAction(name : string, params : Array<any>){
 }
 ```
 
-4. Caso tenha sido cadastrado um `handleNext`. É possível passar duas chaves para o `handleNext`: `question_id`, que redireciona o usuário para a próxima questão, e `question_group_id`, que redireciona o usuário para a primeira questão do question_group. Caso queira criar um novo fluxo de redirecionamento basta editar a lógica da função handleNext, no arquivo [src/nagevationsRules/handleNext.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/handleNext.ts).
+4. Caso tenha sido cadastrado um `handleNext`, é possível passar duas chaves para o `handleNext`: `question_id`, que redireciona o usuário para a próxima questão, e `question_group_id`, que redireciona o usuário para a primeira questão do question_group. Caso queira criar um novo fluxo de redirecionamento, edite a lógica da função handleNext, no arquivo [src/nagevationsRules/handleNext.ts](https://github.com/carolfjunger/pfp-app/blob/main/src/nagevationsRules/handleNext.ts).
 
-5. Caso queira criar uma nova regra. 
+5. Caso queira criar uma nova regra:
 
-5.1. Você deve adicionar uma nova chave no atributo rule, como exemplificado abaixo.
+5.1. Adicione uma nova chave no atributo rule, como exemplificado abaixo.
 
 ```
 UPDATE navegation_rule
@@ -432,7 +434,7 @@ SET rule = '{ "action": "função_a_ser_chamada", "handleNext": {"question_id": 
 WHERE condição;
 ```
 
-5.2 Editar a função `handleNavigationRule` no arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx) e adicionar a condição para tratar a nova regra.
+5.2 Edite a função `handleNavigationRule` no arquivo [src/app/questionnaire/[questionId]/page.tsx](https://github.com/carolfjunger/pfp-app/blob/main/src/app/questionnaire/%5BquestionId%5D/page.tsx) e adicione a condição para tratar a nova regra.
 
 ```
 const handleNavigationRule = async (optionId: number | null, value: string | null) => {
@@ -453,19 +455,20 @@ const handleNavigationRule = async (optionId: number | null, value: string | nul
 
 **Criando um feedback**
 
-1. Definir a mensagem de feedback, se ela deve aparecer logo após o usuário responder a questão ou não e se ela estará vinculada apenas à uma opção ou à pergunta como um todo.
-2. Criar e rodar um script SQL
+1. Defina a mensagem de feedback, se ela deve aparecer logo após o usuário responder a questão ou não e se ela estará vinculada apenas à uma opção ou à pergunta como um todo.
+2. Crie e execute um script SQL
 ```
 INSERT INTO feedback("text", question_id, option_id, after_question)
 VALUES ('texto_do_feedback', id_da_questão, id_da_opção, TRUE/FALSE);
 ```
-3. Caso você queira vincular uma referencia a este feedback: 
-3.1. Criar o script SQL para inserir a referência no banco de dados:
+3. Caso você queira vincular uma referencia a este feedback:
+ 
+3.1. Crie o script SQL para inserir a referência no banco de dados:
 ```
 INSERT INTO "references"(author, title, DOI, url, citation)
 VALUES ('nome_do_autor', 'titulo_da_obra', 'DOI', 'url', '(autor, ano)');
 ```
-3.2. Vincular a referência a citação. Como essa é uma ligação N-N, temos a tabela auxilar `_feedbackToreferences` para tratar este caso. 
+3.2. Vincule a referência a citação. Como essa é uma ligação N-N, temos a tabela auxilar `_feedbackToreferences` para tratar este caso. 
 ```
 INSERT INTO "_feedbackToreferences"(A,B)
 VALUES (id_do_feedback, id_da_referencia);
@@ -473,11 +476,11 @@ VALUES (id_do_feedback, id_da_referencia);
 
 ## Observações sobre o conteúdo
 
-O conteúdo inserido na ferramenta foi baseado em uma pequena pesquisa anterior, mas ele não revela o conteúdo final do sistema. O objetivo foi criar um fluxo de navegação aberto em que depois da revisão de literatura, que está em curso, ou caso algum outro pesquisador deseje utilizar o sistema, possa ser simples criar um novo fluxo e/ou uma nova regra de navegação.
+O conteúdo inserido na ferramenta foi baseado em uma pequena pesquisa anterior, mas ele não revela todo o potencial do sistema. O objetivo foi criar um fluxo de navegação aberto em que, depois da revisão de literatura, que está em curso, ou caso algum outro pesquisador deseje utilizar o sistema, possa ser simples criar um novo fluxo e/ou uma nova regra de navegação.
 
-Hoje, o feedback é apresentado para cada questão e/ou opção. No caso das questões de multipla escolha, o feedback é apresentado de acordo com a opção, mas no caso de questões do tipo input, não existe uma validação da resposta antes de apresentar o feedback (ele sempre aparece após o usuário responder a pergunta), no futuro pretendemos inserir uma validação na resposta para o feedback aparecer de acordo com o que o usuário respondeu. 
+Hoje, o feedback é apresentado para cada questão e/ou opção. No caso das questões de múltipla escolha, o feedback é apresentado de acordo com a opção, mas no caso de questões do tipo input, não existe uma validação da resposta antes de apresentar o feedback (ele sempre aparece após o usuário responder a pergunta). No futuro, pretendemos inserir uma validação na resposta para o feedback aparecer de acordo com o que o usuário respondeu. 
 
-O conteúdo atual segue um fluxo de árvore/floresta, com as perguntas definidas como a imagem abaixo. Cada árvore delimitada por um retangulo pontilhado  é um `question_group`, a saída está sempre para a primeira questão do grupo seguinte. A cor preta indica início e fim dos fluxos. A cor amarela é uma pergunta. A cor azul é um feedback. E, a cor cinza são as referências vinculadas ao feedback. 
+O conteúdo atual segue um fluxo de árvore/floresta, com as perguntas definidas como a imagem abaixo. Cada árvore delimitada por um retângulo pontilhado  é um `question_group`; a saída está sempre apontando para a primeira questão do grupo seguinte. A cor preta indica início e fim dos fluxos. A cor amarela é uma pergunta. A cor azul é um feedback. E a cor cinza são as referências vinculadas ao feedback. 
 
 ![arvore de perguntas PFP](https://github.com/carolfjunger/pfp-app/assets/37667113/19e35232-41af-4179-8075-cb902afa4770)
 
